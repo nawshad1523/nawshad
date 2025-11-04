@@ -1,0 +1,32 @@
+/nawshad-portfolio/
+│── README.md
+│
+├── churn-dashboard-esim-at&t/
+│   ├── README.md
+│   ├── data/ (sample or synthetic data)
+│   ├── sql/
+│   ├── tableau/
+│   └── images/
+│
+├── sales-performance-powerbi/
+│   ├── README.md
+│   ├── data/
+│   ├── dax/
+│   └── screenshots/
+│
+├── inventory-management-system/
+│   ├── README.md
+│   ├── sql/
+│   ├── powerbi/
+│   └── reports/
+│
+├── customer-segmentation-python/
+│   ├── README.md
+│   ├── notebooks/
+│   ├── data/
+│   └── visuals/
+│
+└── social-media-engagement-tableau/
+    ├── README.md
+    ├── data/
+    └── screenshots/
